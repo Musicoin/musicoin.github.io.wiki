@@ -1,0 +1,1 @@
+The $MUSIC R&D section will contain various public R&D projects that the Musicoin team and partners are working on. 
