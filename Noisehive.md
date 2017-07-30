@@ -1,0 +1,1 @@
+Noisehive is a direct licensing music platform that will license music through Musicoin. 
