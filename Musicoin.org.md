@@ -1,0 +1,1 @@
+Musicoin.org is a $MUSIC streaming platform built around a Pay-Per-Play and Tipping mechanism.
