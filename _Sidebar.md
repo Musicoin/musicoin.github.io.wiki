@@ -1,5 +1,4 @@
-$MUSIC Alliance Welcome!
-
+$MUSIC Alliance Welcome! 
 $MUSIC Partners
 
 $MUSIC R&D
