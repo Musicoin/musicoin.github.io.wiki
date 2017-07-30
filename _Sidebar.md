@@ -1,4 +1,4 @@
-**[$MUSIC Alliance Welcome!](https://github.com/Musicoin/musicoin.github.io/wiki/$MUSIC-Alliance-Welcome!)**
+**[$MUSIC Alliance Welcome!](https://github.com/Musicoin/musicoin.github.io/wiki)**
 
 **$MUSIC Partners** 
 
