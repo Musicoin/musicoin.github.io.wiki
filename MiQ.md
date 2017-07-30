@@ -1,0 +1,1 @@
+MiQ is a mobile app maker that will utilize the Musicoin library and offer free plays in a new mobile streaming app.
