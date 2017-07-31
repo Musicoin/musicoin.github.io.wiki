@@ -25,14 +25,14 @@ Online Mixing
 **Recorders/Playback**
 *Samplitude Pro x Suite
 *Ableton Live Suite
-*Logic Pro 9
+*Logic Pro 9 
 **Monitoring/Speakers**
 8Dynaudio Acoustics BM 6A (2)
 8Yamaha HS10W
 *Mackie MR8 (2)
 *Berringer C50a
-*TC Electronic BMC - 2
-**Mic Preamps**
+*TC Electronic BMC - 2 
+**Mic Preamps** 
 * TC Electronic Studio Konnekt 48
 **Microphones**
 * Shure KSM27/SL Large Single-Diaphragm
