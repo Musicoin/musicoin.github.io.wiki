@@ -2,8 +2,8 @@
 
 **[$MUSIC Partners](https://github.com/Musicoin/musicoin.github.io/wiki/$MUSIC-Partners)**
 * [The Hard Data](https://github.com/Musicoin/musicoin.github.io/wiki/The-Hard-Data) 
-* [Hank Kalleen](https://github.com/Musicoin/musicoin.github.io/wiki/Hear-For-You) 
-* [Knock Knock Recording Studio](https://github.com/Musicoin/musicoin.github.io/wiki/Knock-Knock-Recording-Studio)
+* [Hank Kalleen Production](https://github.com/Musicoin/musicoin.github.io/wiki/Hear-For-You) 
+* [Knock Knock Studio](https://github.com/Musicoin/musicoin.github.io/wiki/Knock-Knock-Recording-Studio)
 * [MiQ](https://github.com/Musicoin/musicoin.github.io/wiki/MiQ)
 * [Noisehive](https://github.com/Musicoin/musicoin.github.io/wiki/Noisehive)
 * [OPUS Foundation](https://github.com/Musicoin/musicoin.github.io/wiki/OPUS-Foundation)
