@@ -10,7 +10,7 @@ Ceiling Height:14.0 ft.
 Number of Rooms:2
 Max # of Inputs:12
 
-###Services:
+## Services:
 * Vocal Tracking
 * Mixing
 * Mastering
@@ -21,7 +21,7 @@ Max # of Inputs:12
 * Online Mastering
 * Online Mixing
 
-### Gear
+## Gear
 **Recorders/Playback**
 *Samplitude Pro x Suite
 *Ableton Live Suite
