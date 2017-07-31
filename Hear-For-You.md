@@ -6,10 +6,10 @@ Hear For You is a high end Audio Production Suite designed to work with artists 
 
 ## Studio Details
 
-Largest Room Sq. Ft: 425.0 sq ft.
-Ceiling Height:14.0 ft.
-Number of Rooms:2
-Max # of Inputs:12
+* **Largest Room Sq. Ft:** 425.0 sq ft.
+* **Ceiling Height:** 14.0 ft.
+* **Number of Rooms:** 2
+* **Max # of Inputs:** 12
 
 ## Services:
 * Vocal Tracking
