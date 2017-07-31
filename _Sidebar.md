@@ -1,6 +1,6 @@
 **[$MUSIC Alliance Welcome!](https://github.com/Musicoin/musicoin.github.io/wiki)**
 
-**$MUSIC Partners**
+**[$MUSIC Partners](https://github.com/Musicoin/musicoin.github.io/wiki/$MUSIC-Partners)**
 * [The Hard Data](https://github.com/Musicoin/musicoin.github.io/wiki/The-Hard-Data) 
 * [Hear For You](https://github.com/Musicoin/musicoin.github.io/wiki/Hear-For-You) 
 * [Knock Knock Recording Studio](https://github.com/Musicoin/musicoin.github.io/wiki/Knock-Knock-Recording-Studio)
