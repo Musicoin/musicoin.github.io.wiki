@@ -24,18 +24,16 @@ Hear For You is a high end Audio Production Suite designed to work with artists 
 
 ## Gear
 **Recorders/Playback** 
-
-*Samplitude Pro x Suite
-*Ableton Live Suite
-*Logic Pro 9 
+* Samplitude Pro x Suite
+* Ableton Live Suite
+* Logic Pro 9 
 
 **Monitoring/Speakers** 
-
-*Dynaudio Acoustics BM 6A (2)
-*Yamaha HS10W
-*Mackie MR8 (2)
-*Berringer C50a
-*TC Electronic BMC - 2 
+* Dynaudio Acoustics BM 6A (2)
+* Yamaha HS10W
+* Mackie MR8 (2)
+* Berringer C50a
+* TC Electronic BMC - 2 
 
 **Mic Preamps** 
 * TC Electronic Studio Konnekt 48
