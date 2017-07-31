@@ -1,9 +1,10 @@
 Hear For You is a high end Audio Production Suite designed to work with artists on all stages of audio production from project conceptualization, song writing, production, recording and arranging, to sound design, mixing and mastering. Hear For You specializes in the pre and post production of electronic music and it's many sub genres, delivering cutting edge tracks that stand among today's top releases. Hear For You is owned and operated by Hank Kalleen who has had the pleasure of working with artists such as Paul Oakenfold, Azealia Banks, Angela Mclusky, TC, LA Hero, DJ Theory, Haydn Hoffman, Enso and J Boogie on everything from production and arrangement to mixing and mastering.
 
 1617 Cosmo St. Suite 106 Hollywood, CA 90028 US
+
 (707) 293-3536
-visit the website
-Studio Details
+
+## Studio Details
 
 Largest Room Sq. Ft: 425.0 sq ft.
 Ceiling Height:14.0 ft.
