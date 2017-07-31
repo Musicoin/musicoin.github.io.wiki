@@ -23,12 +23,12 @@ Hear For You is a high end Audio Production Suite designed to work with artists 
 * Online Mixing
 
 ## Gear
-**Recorders/Playback**
+**Recorders/Playback** 
 *Samplitude Pro x Suite
 *Ableton Live Suite
 *Logic Pro 9 
 
-**Monitoring/Speakers**
+**Monitoring/Speakers** 
 *Dynaudio Acoustics BM 6A (2)
 *Yamaha HS10W
 *Mackie MR8 (2)
@@ -38,16 +38,16 @@ Hear For You is a high end Audio Production Suite designed to work with artists 
 **Mic Preamps** 
 * TC Electronic Studio Konnekt 48
 
-**Microphones**
+**Microphones** 
 * Shure KSM27/SL Large Single-Diaphragm
 * Blue Blueberry Cardioid Condenser
 * CAD M9 Tube
 
-**Software Plugin Bundles**
+**Software Plugin Bundles** 
 * Melda Production
 * Waves (Various)
 
-**Virtual Instruments**
+**Virtual Instruments** 
 * Native Instruments
 
 ***requires additional rental fee**
