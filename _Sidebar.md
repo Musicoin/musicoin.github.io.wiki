@@ -8,5 +8,4 @@
 * [Noisehive](https://github.com/Musicoin/musicoin.github.io/wiki/Noisehive)
 * [OPUS Foundation](https://github.com/Musicoin/musicoin.github.io/wiki/OPUS-Foundation)
 
-$MUSIC R&D
-
+**[$MUSIC R&D](https://github.com/Musicoin/musicoin.github.io/wiki/$MUSIC-R&D)**
